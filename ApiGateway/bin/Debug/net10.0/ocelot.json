@@ -1,0 +1,59 @@
+{
+  "GlobalConfiguration": {
+    "BaseUrl": "http://localhost:5050"
+  },
+  "Routes": [
+    {
+        "UpstreamPathTemplate": "/gateway/Product/{everything}",
+        "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+        "DownstreamPathTemplate": "/api/Product/{everything}",
+        "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7002
+        }
+      ],
+      "SwaggerKey": "product"
+    },
+      {
+        "UpstreamPathTemplate": "/gateway/Customer/{everything}",
+        "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+        "DownstreamPathTemplate": "/api/Customer/{everything}",
+        "DownstreamScheme": "http",
+        "DownstreamHostAndPorts": [
+          {
+            "Host": "localhost",
+            "Port": 5181
+          }
+        ],
+        "SwaggerKey": "customer"
+      }
+  ],
+  "SwaggerEndPoints": [
+    {
+      "Key": "customer",
+      "TransformByOcelotConfig": true,
+      "Config": [
+        {
+          "Name": "Customer Service",
+          "Version": "v1",
+          "Url": "http://localhost:5181/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "product",
+      "TransferByCelotConfig": true,
+      "Config": [
+        {
+          "Name": "Product Service",
+          "Version": "v1",
+          "Url": "https://localhost:7002/swagger/v1/swagger.json"
+        }
+      ]
+    }
+  ]
+}
+
+
