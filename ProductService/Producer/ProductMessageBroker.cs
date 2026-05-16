@@ -18,34 +18,29 @@ public class ProductMessageBroker
     public async Task SendOrder(BuyProductDTO dto)
     {
         var connection = await _connectionFactory.CreateConnectionAsync();
+
         using var channel = await connection.CreateChannelAsync();
 
-        await channel.QueueDeclareAsync(
-                queue:"OrderQueue",
-                durable:true,
-                exclusive:false,
-                autoDelete:false,
-                arguments:null
-            );
+        // EXCHANGE
+        await channel.ExchangeDeclareAsync(
+            exchange: "order-exchange",
+            type: ExchangeType.Fanout
+        );
 
         var message = JsonSerializer.Serialize(dto);
+
         var body = Encoding.UTF8.GetBytes(message);
-        var props = new BasicProperties();
 
         await channel.BasicPublishAsync(
-            exchange: "",
-            routingKey: "OrderQueue",
-            mandatory: false,
-            basicProperties: props,
+            exchange: "order-exchange",
+            routingKey: "",
             body: body
         );
 
-        Console.WriteLine("ProductService => Message Sent");
-
-
+        Console.WriteLine("Order Published");
     }
 
-    
+
 
 }
 

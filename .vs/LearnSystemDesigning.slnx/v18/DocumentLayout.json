@@ -3,36 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|c:\\users\\muhammad hammad\\music\\learnsystemdesigning\\productservice\\producer\\productconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|solutionrelative:productservice\\producer\\productconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|c:\\users\\muhammad hammad\\music\\learnsystemdesigning\\productservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|solutionrelative:productservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|c:\\users\\muhammad hammad\\music\\learnsystemdesigning\\productservice\\producer\\productmessagebroker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|solutionrelative:productservice\\producer\\productmessagebroker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|c:\\users\\muhammad hammad\\music\\learnsystemdesigning\\productservice\\producer\\productpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|solutionrelative:productservice\\producer\\productpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{02560D85-3FE8-466B-AEDA-FB9C8FC8F61D}|OrderService\\OrderService.csproj|c:\\users\\muhammad hammad\\music\\learnsystemdesigning\\orderservice\\consumer\\orderconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{02560D85-3FE8-466B-AEDA-FB9C8FC8F61D}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\consumer\\orderconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|c:\\users\\muhammad hammad\\music\\learnsystemdesigning\\productservice\\dtos\\buyproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|solutionrelative:productservice\\dtos\\buyproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|c:\\users\\muhammad hammad\\music\\learnsystemdesigning\\productservice\\producer\\productmessagebroker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|solutionrelative:productservice\\producer\\productmessagebroker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{02560D85-3FE8-466B-AEDA-FB9C8FC8F61D}|OrderService\\OrderService.csproj|c:\\users\\muhammad hammad\\music\\learnsystemdesigning\\orderservice\\dto\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{02560D85-3FE8-466B-AEDA-FB9C8FC8F61D}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\dto\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|c:\\users\\muhammad hammad\\music\\learnsystemdesigning\\productservice\\producer\\productconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|solutionrelative:productservice\\producer\\productconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{02560D85-3FE8-466B-AEDA-FB9C8FC8F61D}|OrderService\\OrderService.csproj|c:\\users\\muhammad hammad\\music\\learnsystemdesigning\\orderservice\\models\\ordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{02560D85-3FE8-466B-AEDA-FB9C8FC8F61D}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\models\\ordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|c:\\users\\muhammad hammad\\music\\learnsystemdesigning\\productservice\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB5A0E4-A3ED-EBD8-B86F-21996AABC09A}|ProductService\\ProductService.csproj|solutionrelative:productservice\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{02560D85-3FE8-466B-AEDA-FB9C8FC8F61D}|OrderService\\OrderService.csproj|c:\\users\\muhammad hammad\\music\\learnsystemdesigning\\orderservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{02560D85-3FE8-466B-AEDA-FB9C8FC8F61D}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C8E1EF95-431B-25F3-1DD5-ECA73FFFCCD1}|CustomerService\\CustomerService.csproj|c:\\users\\muhammad hammad\\music\\learnsystemdesigning\\customerservice\\producer\\customerpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8E1EF95-431B-25F3-1DD5-ECA73FFFCCD1}|CustomerService\\CustomerService.csproj|solutionrelative:customerservice\\producer\\customerpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,80 +42,54 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\ProductService\\Program.cs",
-              "RelativeDocumentMoniker": "ProductService\\Program.cs",
-              "ToolTip": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\ProductService\\Program.cs",
-              "RelativeToolTip": "ProductService\\Program.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAAABkAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-04T11:06:29.295Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "ProductConsumer.cs",
               "DocumentMoniker": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\ProductService\\Producer\\ProductConsumer.cs",
               "RelativeDocumentMoniker": "ProductService\\Producer\\ProductConsumer.cs",
               "ToolTip": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\ProductService\\Producer\\ProductConsumer.cs",
               "RelativeToolTip": "ProductService\\Producer\\ProductConsumer.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAADQAAABbAAAAAAAAAA==",
+              "ViewState": "AgIAADYAAAAAAAAAAAAIwEAAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-04T10:48:49.252Z",
+              "WhenOpened": "2026-05-07T06:20:34.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\ProductService\\Producer\\ProductPublisher.cs",
+              "RelativeDocumentMoniker": "ProductService\\Producer\\ProductPublisher.cs",
+              "ToolTip": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\ProductService\\Producer\\ProductPublisher.cs",
+              "RelativeToolTip": "ProductService\\Producer\\ProductPublisher.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T06:02:08.159Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "BuyProductDTO.cs",
-              "DocumentMoniker": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\ProductService\\DTOs\\BuyProductDTO.cs",
-              "RelativeDocumentMoniker": "ProductService\\DTOs\\BuyProductDTO.cs",
-              "ToolTip": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\ProductService\\DTOs\\BuyProductDTO.cs",
-              "RelativeToolTip": "ProductService\\DTOs\\BuyProductDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\ProductService\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ProductService\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\ProductService\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ProductService\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAAAOMAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-03T06:09:36.038Z",
+              "WhenOpened": "2026-05-06T11:16:39.608Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "OrderDTO.cs",
-              "DocumentMoniker": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\OrderService\\DTO\\OrderDTO.cs",
-              "RelativeDocumentMoniker": "OrderService\\DTO\\OrderDTO.cs",
-              "ToolTip": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\OrderService\\DTO\\OrderDTO.cs",
-              "RelativeToolTip": "OrderService\\DTO\\OrderDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-02T11:42:59.119Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "OrderConsumer.cs",
               "DocumentMoniker": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\OrderService\\Consumer\\OrderConsumer.cs",
               "RelativeDocumentMoniker": "OrderService\\Consumer\\OrderConsumer.cs",
               "ToolTip": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\OrderService\\Consumer\\OrderConsumer.cs",
               "RelativeToolTip": "OrderService\\Consumer\\OrderConsumer.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAACEAAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAAAsBAAAAAAAAAAAIwBQBAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-02T11:23:31.124Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "OrderModel.cs",
-              "DocumentMoniker": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\OrderService\\Models\\OrderModel.cs",
-              "RelativeDocumentMoniker": "OrderService\\Models\\OrderModel.cs",
-              "ToolTip": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\OrderService\\Models\\OrderModel.cs",
-              "RelativeToolTip": "OrderService\\Models\\OrderModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-03T07:20:39.832Z",
+              "WhenOpened": "2026-05-06T11:01:47.135Z",
               "EditorCaption": ""
             },
             {
@@ -134,23 +100,22 @@
               "RelativeDocumentMoniker": "ProductService\\Producer\\ProductMessageBroker.cs",
               "ToolTip": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\ProductService\\Producer\\ProductMessageBroker.cs",
               "RelativeToolTip": "ProductService\\Producer\\ProductMessageBroker.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-02T10:37:52.177Z",
+              "WhenOpened": "2026-05-07T06:20:52.147Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\OrderService\\Program.cs",
-              "RelativeDocumentMoniker": "OrderService\\Program.cs",
-              "ToolTip": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\OrderService\\Program.cs",
-              "RelativeToolTip": "OrderService\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "CustomerPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\CustomerService\\Producer\\CustomerPublisher.cs",
+              "RelativeDocumentMoniker": "CustomerService\\Producer\\CustomerPublisher.cs",
+              "ToolTip": "C:\\Users\\muhammad hammad\\Music\\LearnSystemDesigning\\CustomerService\\Producer\\CustomerPublisher.cs",
+              "RelativeToolTip": "CustomerService\\Producer\\CustomerPublisher.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwC0AAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-03T07:16:47.802Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-07T06:01:44.055Z"
             }
           ]
         }

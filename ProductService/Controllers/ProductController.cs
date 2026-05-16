@@ -6,6 +6,7 @@ using Microsoft.Extensions.Caching.Distributed;
 using ProductService.CustomGenericClass;
 using ProductService.DTOs;
 using ProductService.Models;
+using ProductService.Producer;
 using ProductService.Service;
 using System.Net.Http;
 using System.Text.Json;
@@ -21,12 +22,14 @@ namespace ProductService.Controllers
         private readonly IDistributedCache _cache;
         private readonly ICacheService _cacheService;
         private readonly ProductMessageBroker _broker;
-        public ProductController(MyDbContext context, IDistributedCache cache, ICacheService cacheService, ProductMessageBroker broker)
+        private readonly ProductPublisher _publisher;
+        public ProductController(MyDbContext context, IDistributedCache cache, ICacheService cacheService, ProductMessageBroker broker, ProductPublisher productPublisher)
         {
             _context = context;
             _cache = cache;
             _cacheService = cacheService;
             _broker = broker;
+            _publisher = productPublisher;
         }
 
         [HttpGet("GetProducts")]
@@ -79,22 +82,29 @@ namespace ProductService.Controllers
         }
 
         [HttpPost("CreateProduct")]
-        public async Task<ActionResult<ProductModel>> CreateProduct(List<ProductModel> product)
+        public async Task<ActionResult> CreateProduct(List<ProductModel> products)
         {
             using var transaction = await _context.Database.BeginTransactionAsync();
+
             try
             {
-                await _context.Products.AddRangeAsync(product);
+                await _context.Products.AddRangeAsync(products);
                 await _context.SaveChangesAsync();
-                await _cacheService.DeleteDataAsync<ProductModel>("GetProducts");
-                foreach (var p in product)
-                {
-                    await _cacheService.DeleteDataAsync<ProductModel>($"GetCategory_{p.ProductCategory}");
-                }
+
                 await transaction.CommitAsync();
-                return Ok(new { message = "Data insert successfully!" });
+
+                // Cache cleanup (optimized)
+                await _cacheService.DeleteDataAsync<ProductModel>("GetProducts");
+
+                var categories = products.Select(x => x.ProductCategory).Distinct();
+                foreach (var cat in categories)
+                {
+                    await _cacheService.DeleteDataAsync<ProductModel>($"GetCategory_{cat}");
+                }
+
+                return Ok(new { message = "Products inserted successfully!" });
             }
-            catch (Exception)
+            catch
             {
                 await transaction.RollbackAsync();
                 throw;
@@ -185,7 +195,41 @@ namespace ProductService.Controllers
         [HttpPost("buy-product")]
         public async Task<IActionResult> BuyProduct(BuyProductDTO buyProductDTO)
         {
-            await _broker.SendOrder(buyProductDTO);
+            // Optional: validation
+            var product = await _context.Products
+                .FirstOrDefaultAsync(x => x.Id == buyProductDTO.ProductId);
+
+            if (product == null)
+                return NotFound("Product not found");
+
+            if (product.ProductQuantity < buyProductDTO.Quantity)
+                return BadRequest("Not enough stock");
+
+            var eventData = new ProductEventDTO
+            {
+                EventType = "Created",
+                ProductId = product.Id,
+                ProductName = product.ProductName,
+                ProductPrice = product.ProductPrice
+            };
+            await _publisher.ProductPub(eventData);
+            await _context.OutboxMessages.AddAsync(new ProductOutBoxMessage
+            {
+                Payload = JsonSerializer.Serialize(eventData),
+                EventType = "Created",
+                IsPublished = false,
+                CreatedAt = DateTime.UtcNow
+            });
+            await _context.SaveChangesAsync();
+
+            await _broker.SendOrder(new BuyProductDTO
+            {
+                ProductId = buyProductDTO.ProductId,
+                CustomerId = buyProductDTO.CustomerId,
+                Quantity = buyProductDTO.Quantity,
+                CreatedAt = DateTime.UtcNow
+            });
+
             return Ok("Order Message Sent to RabbitMQ!");
         }
     }

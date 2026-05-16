@@ -159,22 +159,12 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "product",
+        "Name": "products",
         "Type": "System.Collections.Generic.List\u00601[[ProductService.Models.ProductModel, ProductService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": [
-      {
-        "Type": "ProductService.Models.ProductModel",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
   },
   {
     "ContainingType": "ProductService.Controllers.ProductController",

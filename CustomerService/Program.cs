@@ -1,4 +1,5 @@
 using CustomerService.Models;
+using CustomerService.Producer;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -8,7 +9,7 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
-
+builder.Services.AddScoped<CustomerPublisher>();
 var connectionString = builder.Configuration.GetConnectionString("MyConn");
 builder.Services.AddDbContext<CustomerDbContext>(options =>
     options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString)));

@@ -27,11 +27,16 @@ namespace ProductService.Producer
             var connection = await _connectionFactory.CreateConnectionAsync();
             var channel = await connection.CreateChannelAsync();
             await channel.QueueDeclareAsync(
-                queue:"OrderQueue",
+                queue:"ProductStockQueue",
                 durable:true,
                 exclusive:false,
                 autoDelete:false,
                 arguments:null
+                );
+
+            await channel.ExchangeDeclareAsync(
+                exchange: "order-exchange",
+                type: ExchangeType.Fanout
                 );
 
             var consumer = new AsyncEventingBasicConsumer(channel);
@@ -57,10 +62,15 @@ namespace ProductService.Producer
             };
 
             await channel.BasicConsumeAsync(
-                queue: "OrderQueue",
+                queue: "ProductStockQueue",
                 autoAck: true,
                 consumer: consumer
             );
+            await channel.QueueBindAsync(
+                queue: "ProductStockQueue",
+                exchange: "order-exchange",
+                routingKey: ""
+             );
         }
     }
 }

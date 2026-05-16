@@ -1,6 +1,6 @@
 {
   "GlobalConfiguration": {
-    "BaseUrl": "http://localhost:5050"
+    "BaseUrl": "https://localhost:5050"
   },
   "Routes": [
     {
@@ -20,11 +20,11 @@
         "UpstreamPathTemplate": "/gateway/Customer/{everything}",
         "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
         "DownstreamPathTemplate": "/api/Customer/{everything}",
-        "DownstreamScheme": "http",
+        "DownstreamScheme": "https",
         "DownstreamHostAndPorts": [
           {
             "Host": "localhost",
-            "Port": 5181
+            "Port": 7001
           }
         ],
         "SwaggerKey": "customer"
@@ -38,13 +38,13 @@
         {
           "Name": "Customer Service",
           "Version": "v1",
-          "Url": "http://localhost:5181/swagger/v1/swagger.json"
+          "Url": "https://localhost:7001/swagger/v1/swagger.json"
         }
       ]
     },
     {
       "Key": "product",
-      "TransferByCelotConfig": true,
+      "TransformByOcelotConfig": true,
       "Config": [
         {
           "Name": "Product Service",

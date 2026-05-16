@@ -9,5 +9,7 @@ namespace OrderService.Models
             
         }
         public DbSet<OrderModel> Orders { get; set; }
+        public DbSet<Product> Products { get; set; }
+        public DbSet<Customer> Customers { get; set; }
     }
 }

@@ -9,5 +9,6 @@ namespace ProductService.Models
             
         }
         public DbSet<ProductModel> Products { get; set; }
+        public DbSet<ProductOutBoxMessage> OutboxMessages { get; set; }
     }
 }

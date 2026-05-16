@@ -22,6 +22,7 @@ builder.Services.AddStackExchangeRedisCache(options =>
 });
 builder.Services.AddScoped<ICacheService, CacheService>();
 builder.Services.AddScoped<ProductMessageBroker>();
+builder.Services.AddScoped<ProductPublisher>();
 builder.Services.AddHostedService<ProductConsumer>();
 var app = builder.Build();
 

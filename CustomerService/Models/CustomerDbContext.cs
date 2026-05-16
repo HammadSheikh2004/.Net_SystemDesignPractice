@@ -9,5 +9,6 @@ namespace CustomerService.Models
             
         }
         public DbSet<CustomerModel> Customers { get; set; }
+        public DbSet<OutBoxMessage> OutBoxes { get; set; }
     }
 }
